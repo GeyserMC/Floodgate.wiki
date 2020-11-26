@@ -140,3 +140,37 @@ form.setResponseHandler(responseData -> {
 ```
 
 ## Advanced stuff
+
+The FormBuilder also has support for translating the data used in the builder.<br>
+To add a translator, you can use the `translator(BiFunction<String, String, String>)` or the `translator(BiFunction<String, String, String>, String)` method:
+```
+_Modal_Form form = _Modal_Form.builder()
+    .translator(this::translate, userLanguage)
+    .title("Title")
+    .content("Content")
+    .button1("translate.button1")
+    .button2("translate.button2")
+    .build();
+
+public String translate(String key, String locale) {
+    // this method will be called for every string, in this case, 4 times:
+    // Title, Content, translate.button1, translate.button2
+    // your own translate logic here
+    // return the value that replaces the key
+}
+```
+Or you can have the translate method directly in the FormBuilder instead of a separate method:
+```
+_Modal_Form form = _Modal_Form.builder()
+    .translator((key, unused) -> {
+        // this method will be called for every string, in this case, 4 times:
+        // Title, Content, translate.button1, translate.button2
+        // since this isn't a separate method, you don't need the locale argument, so it's unused.
+        // your own translate logic here
+        // return the value that replaces the key
+    })
+    .title("Title")
+    .content("Content")
+    .button1("translate.button1")
+    .button2("translate.button2")
+    .build();
