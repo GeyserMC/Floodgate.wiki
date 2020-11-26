@@ -7,7 +7,9 @@ Bedrock knows three types of Forms:
 * ModalForm
 * SimpleForm
 
-We'll discuss them one by one starting with the easiest and ending with the least easy form type.
+We'll discuss them one by one starting with the easiest and ending with the least easy form type.<br>
+After that, you get an overview of every single component.<br>
+Then we'll talk about sending the form, receiving a response and doing advanced stuff.<br>
 
 ## ModalForm
 
@@ -79,3 +81,20 @@ Forms have different component types, most of them are limited to the CustomForm
 ### Stepslider
 
 ### Toggle
+
+## Sending a form
+
+After you decided which form type you want to use and finished filling in the actual content, it's time to send the Form to the Bedrock player.<br>
+You can do that by calling the API and send a form to the player's UUID and the form:
+```
+FloodgateApi.getInstance().sendForm(uuid, form); // or #sendForm(uuid, formBuilder)
+```
+Or you can do it by using the Player's FloodgatePlayer instance:
+```
+FloodgatePlayer player = FloodgateApi.getInstance().getPlayer(uuid);
+player.sendForm(uuid, form); // or #sendForm(uuid, formBuilder)
+```
+
+## Receiving a response from the client
+
+## Advanced stuff
