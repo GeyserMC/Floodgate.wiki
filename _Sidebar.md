@@ -1,0 +1,6 @@
+- [Floodgate home](Home)
+- [Floodgate API](Floodgate-API)
+  - [Floodgate Player](Floodgate-Player-(API))
+  - [Forms](Forms-(API))
+  - [Player Linking](Player-Linking-(API))
+  - [Injector Addon](Injector-Addons-(API))
