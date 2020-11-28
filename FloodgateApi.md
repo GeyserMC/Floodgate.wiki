@@ -10,7 +10,8 @@ FloodgateApi.getInstance();
 ```
 
 After you got the instance, you have access to all the methods.<br>
-We'll highlight a few to get you started quickly:
+We'll highlight a few to get you started quickly.<br>
+Use the documentation in the API module to see (and get info about) every single method available.
 
 `FloodgateApi#isBedrockPlayer(UUID)`<br>
 Used to check if the given UUID of an **online** player is a Bedrock player.
