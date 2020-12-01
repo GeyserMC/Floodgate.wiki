@@ -20,7 +20,7 @@ You have a title, description (content) and two buttons.
 
 Code used in the image:
 
-```
+```java
 ModalForm.builder()
     .title("Title")
     .content("Content")
@@ -36,7 +36,7 @@ It's still limited to title, content and buttons, but these buttons can also hav
 ![Example of a SimpleForm](https://i.imgur.com/3rj2OQ2.png)
 
 Code used in the image:
-```
+```java
 SimpleForm.builder()
     .title("Title")
     .content("Content")
@@ -55,7 +55,7 @@ See [Components](#Components) for more information about every component you can
 
 Code used in the image:
 
-```
+```java
 CustomForm.builder()
     .title("Title")
     .dropdown("Text", "Option 1", "Option 2")
@@ -86,11 +86,11 @@ Forms have different component types, most of them are limited to the CustomForm
 
 After you decided which form type you want to use and finished filling in the actual content, it's time to send the Form to the Bedrock player.<br>
 You can do that by calling the API and send a form to the player's UUID and the form:
-```
+```java
 FloodgateApi.getInstance().sendForm(uuid, form); // or #sendForm(uuid, formBuilder)
 ```
 Or you can do it by using the Player's FloodgatePlayer instance:
-```
+```java
 FloodgatePlayer player = FloodgateApi.getInstance().getPlayer(uuid);
 player.sendForm(uuid, form); // or #sendForm(uuid, formBuilder)
 ```
@@ -99,7 +99,7 @@ player.sendForm(uuid, form); // or #sendForm(uuid, formBuilder)
 
 It's nice and all that we can send forms to a client, but we also want to be able to get a response from a client and  being able to handle them.<be>
 We can do that using the `responseHandler(BiConsumer<? extends Form, String>)` method in the FormBuilder:
-```
+```java
 _Modal_Form.builder()
     .title("Feedback form")
     .content("We're asking for feedback, are you willing to enter some feedback to improve our server?")
@@ -121,7 +121,7 @@ _Modal_Form.builder()
     });
 ```
 Or using the response handler setter of the Form (not a FormBuilder):
-```
+```java
 _Modal_Form form = ...;
 form.setResponseHandler(responseData -> {
     _Modal_FormResponse response = form.parseResponse(responseData);
@@ -143,7 +143,7 @@ form.setResponseHandler(responseData -> {
 
 The FormBuilder also has support for translating the data used in the builder.<br>
 To add a translator, you can use the `translator(BiFunction<String, String, String>)` or the `translator(BiFunction<String, String, String>, String)` method:
-```
+```java
 _Modal_Form form = _Modal_Form.builder()
     .translator(this::translate, userLanguage)
     .title("Title")
@@ -160,7 +160,7 @@ public String translate(String key, String locale) {
 }
 ```
 Or you can have the translate method directly in the FormBuilder instead of a separate method:
-```
+```java
 _Modal_Form form = _Modal_Form.builder()
     .translator((key, unused) -> {
         // this method will be called for every string, in this case, 4 times:
@@ -174,3 +174,4 @@ _Modal_Form form = _Modal_Form.builder()
     .button1("translate.button1")
     .button2("translate.button2")
     .build();
+```
