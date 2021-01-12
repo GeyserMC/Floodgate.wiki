@@ -92,7 +92,17 @@ FloodgateApi.getInstance().sendForm(uuid, form); // or #sendForm(uuid, formBuild
 Or you can do it by using the Player's FloodgatePlayer instance:
 ```java
 FloodgatePlayer player = FloodgateApi.getInstance().getPlayer(uuid);
-player.sendForm(uuid, form); // or #sendForm(uuid, formBuilder)
+player.sendForm(form); // or #sendForm(formBuilder)
+```
+So you can make and send forms in a pretty compact way by doing something like this:
+```java
+FloodgatePlayer player = FloodgateApi.getInstance().getPlayer(uuid);
+...
+player.sendForm(
+    new CustomForm.Builder()
+        .title("My cool title")
+        .content("10/10 content")
+));
 ```
 
 ## Receiving a response from the client
