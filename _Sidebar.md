@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Floodgate 2.0, explained](Floodgate-2.0)
 - API information
   - [FloodgateApi](FloodgateApi)
   - [FloodgatePlayer](FloodgatePlayer)
