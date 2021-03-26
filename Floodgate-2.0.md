@@ -3,7 +3,7 @@ Floodgate 2.0 is a major update to Floodgate. It has a lot of new features, conc
 Content:
 - [What is Floodgate?](#What-is-Floodgate)
 - [What has Floodgate 2.0 to offer?](#What-has-Floodgate-2.0-to-offer)
-- [How do I migrate from Floodgate 1.0 to Floodgate 2.0?](#How-do-I-migrate-from-Floodgate-1.0-to-Floodgate-2.0)
+- [How do I migrate from Floodgate 1.0 to Floodgate 2.0?](#How-do-I-migrate-from-Floodgate-10-to-Floodgate-20)
 - [What is the Global Api?](#What-is-the-Global-Api)
 - [What is Global Linking?](#What-is-Global-Linking)
 - [What is skin uploading?](#What-is-skin-uploading)
@@ -27,7 +27,7 @@ Probably not everyone will understand what has been said, so here is a step-by-s
 4. Restart the other servers and check for errors.
 5. Try to join Geyser with one account to check if everything works as expected. If it doesn't, please make sure that you followed every step correctly. If you did everything correctly and it still doesn't work, join our Discord to get support.
 
-Depending if you want to keep using [Global Linking](#What-is-Global-Linking), which is enabled by default, you should be ready to go. If you for whatever reason don't want to use Global Linking, you can always choose to not use it. You can find the download links for the supported databases [at the same place where you can download Floodgate 2.0](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/dev%252F2.0/). Note that there is no wiki page with info how to use that yet, but will likely be there in the future.
+Depending on if you want to keep using [Global Linking](#What-is-Global-Linking), which is enabled by default, you should be ready to go.
 
 ## What is the Global Api?
 The Global Api is an API that is available for every server. It currently includes: [Global Linking](#What-is-Global-Linking), [skin uploading](#What-is-skin-uploading), getting a xuid by gamertag, and getting a gamertag by xuid.
@@ -56,6 +56,8 @@ player-link:
 ([see the default config](https://github.com/GeyserMC/Floodgate/blob/dev/2.0/common/src/main/resources/config.yml))
 
 Once you saved the config and reloaded your server you should be using Global Linking.
+
+If you for whatever reason don't want to use Global Linking, you can choose to not use it. You can find the download links for the supported databases [at the same place where you can download Floodgate 2.0](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/dev%252F2.0/). Note that there is no wiki page with info on how to use that yet, but will likely be there in the future.
 
 ## What is skin uploading?
 Skin uploading is also a part of the [Global Api](#What-is-the-Global-Api). It is responsible for converting Bedrock skins to Java skins and uploading them to make them show up on Java Edition.
