@@ -55,7 +55,7 @@ player-link:
 ```
 ([see the default config](https://github.com/GeyserMC/Floodgate/blob/dev/2.0/common/src/main/resources/config.yml))
 
-Once you saved the config and reloaded your server you should be using Global Linking.
+Once you saved the config and restarted your server you should be using Global Linking.
 
 If you for whatever reason don't want to use Global Linking, you can choose to not use it. You can find the download links for the supported databases [at the same place where you can download Floodgate 2.0](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/dev%252F2.0/). Note that there is no wiki page with info on how to use that yet, but will likely be there in the future.
 
