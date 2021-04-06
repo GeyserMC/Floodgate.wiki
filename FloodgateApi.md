@@ -13,14 +13,14 @@ After you got the instance, you have access to all the methods.<br>
 We'll highlight a few to get you started quickly.<br>
 Use the documentation in the API module to see (and get info about) every single method available.
 
-`FloodgateApi#isBedrockPlayer(UUID)`<br>
+`FloodgateApi#isFloodgatePlayer(UUID)`<br>
 Used to check if the given UUID of an **online** player is a Bedrock player.
 
 `FloodgateApi#getPlayer(UUID)`<br>
 Used to get the FloodgatePlayer instance of an **online** player.<br>
 Click [here](FloodgatePlayer) to get more information about the FloodgatePlayer class.
 
-**Note**: You don't need to wait until the Bedrock player is online to use the getPlayer and isBedrockPlayer methods.<br>
+**Note**: You don't need to wait until the Bedrock player is online to use the getPlayer and isFloodgatePlayer methods.<br>
 You can even use them in the pre-login events.
 
 `FloodgateApi#getPlayerLink()`<br>
