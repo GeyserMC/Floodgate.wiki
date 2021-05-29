@@ -1,5 +1,12 @@
 Floodgate 2.0 is a major update to Floodgate. It has a lot of new features, concepts, and bugfixes. Because of that, we decided to make a wiki page dedicated to Floodgate 2.0.
 
+## Download
+
+After Geyser's 1.17 changes are merged, these links will become obsolete as Floodgate 2.0 is intended to become a part of the main Geyser branch at that time.
+
+Floodgate 2.0: https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/dev%252F2.0/
+Geyser changes required for Floodgate: https://ci.opencollab.dev/job/GeyserMC/job/Geyser/job/floodgate-2.0/
+
 Content:
 - [What is Floodgate?](#What-is-Floodgate)
 - [What has Floodgate 2.0 to offer?](#What-has-Floodgate-2.0-to-offer)
