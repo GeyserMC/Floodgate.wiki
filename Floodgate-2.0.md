@@ -8,7 +8,8 @@ Floodgate 2.0: https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/dev%252F
 
 Geyser changes required for Floodgate: https://ci.opencollab.dev/job/GeyserMC/job/Geyser/job/floodgate-2.0/
 
-Content:
+## Content
+
 - [What is Floodgate?](#What-is-Floodgate)
 - [What has Floodgate 2.0 to offer?](#What-has-Floodgate-2.0-to-offer)
 - [How do I migrate from Floodgate 1.0 to Floodgate 2.0?](#How-do-I-migrate-from-Floodgate-10-to-Floodgate-20)
