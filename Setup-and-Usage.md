@@ -53,7 +53,7 @@ Depending on if you want to keep using [Global Linking](Features.md#What-is-Glob
 
 In your Floodgate config, change `username-prefix` to whichever prefix you desire - you can set it to `""` and there will be no prefix.
 
-On some older Paper servers (or any forks that use them), you may need to also shut down your server and delete your `usercache.json` file located in the same folder as your server jar to prevent users who already joined from having the old prefix. See below if you qualify.
+On some older Paper servers (or any forks that use them), you may need to also shut down your server and delete your `usercache.json` file located in the same folder as your server jar to prevent users who already joined from having the old prefix. See [this issue](Issues.md#Prefix-is not-changing-on-the-server-after-changing-it in-the-config.) for more information.
 
 ## Obtaining UUIDs for Floodgate players
 Check your server logs, or use [this](https://floodgate-uuid.heathmitchell1.repl.co/) page. If this doesn't work, then try this method:
