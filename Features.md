@@ -25,12 +25,12 @@ player-link:
   # accounts, allowing people to link once, join everywhere (on servers with global linking).
   use-global-linking: true
 ```
-([see the default config](https://github.com/GeyserMC/Floodgate/blob/dev/2.0/common/src/main/resources/config.yml))
+([see the default config](https://github.com/GeyserMC/Floodgate/blob/dev/master/common/src/main/resources/config.yml))
 
 Once you saved the config and restarted your server you should be using Global Linking.
 
 ### Local Linking
-If you for whatever reason don't want to use Global Linking, you can choose to not use it. You can find the download links for the supported databases [at the same place where you can download Floodgate 2.0](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/dev%252F2.0/). Note that there is no wiki page with info on how to use that yet, but will likely be there in the future.
+If you for whatever reason don't want to use Global Linking, you can choose to not use it. You can find the download links for the supported databases [at the same place where you can download Floodgate 2.0](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/). Note that there is no wiki page with info on how to use that yet, but will likely be there in the future.
 
 ## What is skin uploading?
 Skin uploading is also a part of the [Global Api](#What-is-the-Global-Api). It is responsible for converting Bedrock skins to Java skins and uploading them to make them show up on Java Edition.
