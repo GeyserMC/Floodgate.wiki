@@ -52,7 +52,3 @@ Skin uploading is also a part of the [Global Api](#What-is-the-Global-Api). It i
 ## Changes to the Floodgate API
 The Floodgate API has also changed. The most important change is that the API methods are no longer static and instead instance-based (you can get the instance using `FloodgateApi#getInstance()`). Most [API methods also have a simple explanation](https://github.com/GeyserMC/Floodgate/tree/dev/2.0/api/src/main/java/org/geysermc/floodgate/api). The [Floodgate Api page](FloodgateApi) will be improved later.
 
-## What is Cumulus?
-Cumulus is the new Forms API that we use in Geyser and Floodgate. The source code is available [here](https://github.com/GeyserMC/Cumulus). More information about it and examples can be found [here](Forms)
-
-![Example of a SimpleForm](https://i.imgur.com/3rj2OQ2.png)

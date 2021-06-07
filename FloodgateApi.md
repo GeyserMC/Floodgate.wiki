@@ -1,7 +1,13 @@
-Floodgate has an API to extend what is possible and allow servers to get information about the Bedrock client.
+###Floodgate has an API to extend what is possible and allow servers to get information about the Bedrock client.
 
 This page will contain information about class FloodgateApi.<br>
 See the sidebar for more information about other parts of the API.
+
+### Accessing the Floodgate API
+
+The Floodgate API has changed in Floodgate 2.0. The most important change is that the API methods are no longer static and instead instance-based, as shown below. 
+
+---
 
 The class FloodgateApi is the base class of the API and you need to use it to access any part of the API.<br>
 To access it, you simply type:
@@ -10,8 +16,10 @@ FloodgateApi.getInstance();
 ```
 
 After you got the instance, you have access to all the methods.<br>
-We'll highlight a few to get you started quickly.<br>
-Use the documentation in the API module to see (and get info about) every single method available.
+Use the documentation in the API module to see (and get info about) every single method available.  
+Most [API methods have a simple explanation](https://github.com/GeyserMC/Floodgate/tree/dev/master/api/src/main/java/org/geysermc/floodgate/api).
+
+#### We'll highlight a few to get you started quickly:<br>
 
 `FloodgateApi#isFloodgatePlayer(UUID)`<br>
 Used to check if the given UUID of an **online** player is a Bedrock player.

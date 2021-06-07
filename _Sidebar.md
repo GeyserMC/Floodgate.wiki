@@ -9,4 +9,4 @@
 - API information
   - [FloodgateApi](FloodgateApi.md)
   - [FloodgatePlayer](FloodgatePlayer.md)
-  - [Forms](Forms.md)
+  - [Forms and Cumulus](Forms.md)

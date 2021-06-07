@@ -1,11 +1,13 @@
-## Introduction to Forms
+# What is Cumulus?
 
-Bedrock has a cool exclusive feature called Forms.<br>
-While they're exclusive to Bedrock, using the Floodgate API, you're able to use them.<br>
+Bedrock Edition has a cool exclusive feature called Forms.<br>
+Cumulus is the new Forms API that we use in Geyser and Floodgate. The source code is available [here](https://github.com/GeyserMC/Cumulus).
+You can access the Cumulus API through the [Floodgate API](FloodgateApi.md).
+
 Bedrock knows three types of Forms:
-* CustomForm
 * ModalForm
 * SimpleForm
+* CustomForm
 
 We'll discuss them one by one starting with the easiest and ending with the least easy form type.<br>
 After that, you get an overview of every single component.<br>

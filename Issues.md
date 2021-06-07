@@ -1,6 +1,9 @@
 # Known Issues & Caveats
 If an issue you're experiencing is not listed here, please consider joining the Geyser [Discord](http://discord.geysermc.org/).
 
+### Running commands
+In some instances, like if you have the `username-prefix` set to `*`, you may need to wrap the Bedrock player's username in quotes; for example: `/tp "*BedrockPlayer"`. Setting the prefix to `.` should also fix this.
+
 ### Access token can not be null or empty
 This may be because you forgot to set the auth-type in the config to `floodgate`. ~~If that isn't it, check to make sure your config contains the line `floodgate-key-file: public-key.pem`. If not, just copy that in directly.~~
 
