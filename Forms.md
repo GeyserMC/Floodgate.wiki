@@ -69,18 +69,25 @@ CustomForm.builder()
 Forms have different component types, most of them are limited to the CustomForm and some are available to everything but CustomForm.
 
 ### Button
+Limited to ModalForm and SimpleForm. With SimpleForm, buttons can have image icons and there can be more than 2.
 
 ### Dropdown
+Limited to CustomForm
 
 ### Input
+Limited to CustomForm.
 
 ### Label
+???
 
 ### Slider
+Limited to CustomForm.
 
 ### Stepslider
+Limited to CustomForm.
 
 ### Toggle
+Limited to CustomForm.
 
 ## Sending a form
 

@@ -1,8 +1,11 @@
 - [Home](Home)
+- [Setup and Usage](Setup-and-Usage)
 - [Floodgate 2.0, explained](Floodgate-2.0)
+- [Features](Features)
+  - [GlobalApi](Features#what-is-the-global-api)
+  - [Account Linking](Features#what-is-global-linking)
+  - [Skin Uploading](Features#what-is-skin-uploading)
 - API information
   - [FloodgateApi](FloodgateApi)
   - [FloodgatePlayer](FloodgatePlayer)
   - [Forms](Forms)
-  - [PlayerLink](PlayerLink)
-  - [InjectorAddon](InjectorAddon)

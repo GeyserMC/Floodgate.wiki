@@ -2,41 +2,17 @@ Floodgate 2.0 is a major update to Floodgate. It has a lot of new features, conc
 
 ## Download
 
-After Geyser's 1.17 changes are merged, these links will become obsolete as Floodgate 2.0 is intended to become a part of the main Geyser branch at that time.
-
-Floodgate 2.0: https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/dev%252F2.0/
-
-Geyser changes required for Floodgate: https://ci.opencollab.dev/job/GeyserMC/job/Geyser/job/floodgate-2.0/
+Floodgate 2.0: https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/
+Geyser: https://ci.opencollab.dev/job/GeyserMC/job/Geyser/job/master/
 
 ## Content
 
-- [What is Floodgate?](#What-is-Floodgate)
-- [What has Floodgate 2.0 to offer?](#What-has-Floodgate-2.0-to-offer)
 - [How do I migrate from Floodgate 1.0 to Floodgate 2.0?](#How-do-I-migrate-from-Floodgate-10-to-Floodgate-20)
 - [What is the Global Api?](#What-is-the-Global-Api)
 - [What is Global Linking?](#What-is-Global-Linking)
 - [What is skin uploading?](#What-is-skin-uploading)
 - [Changes to the Floodgate API](#Changes-to-the-Floodgate-API)
 - [What is Cumulus?](#What-is-Cumulus)
-
-## What is Floodgate?
-Floodgate is a hybrid mode plugin that allows Minecraft: Bedrock Accounts to join Minecraft: Java Edition servers without needing a Minecraft: Java Edition account. This is something you install in addition to Geyser. Unlike Geyser, Floodgate can only be installed as a plugin on Spigot (including Paper and forks), Bungeecord, and Velocity, and can only be utilized on servers that have it installed.
-
-## What has Floodgate 2.0 to offer?
-Floodgate 2.0 is a rewrite of Floodgate 1.0, with various bugfixes and improvements. It also introduces new features: being able to [see Bedrock player skins on Java edition](#What-is-skin-uploading), being able to [use Bedrock forms](#What-is-Cumulus), link your account once and login on every server that has [Global Linking](#What-is-Global-Linking) enabled, and the [Global Api](#What-is-the-Global-Api).<br>
-While Floodgate 2.0 is still in development, the biggest changes are done. By allowing people to test Floodgate 2.0 we hope to fix the remaining problems (if there are any) before releasing it.
-
-## How do I migrate from Floodgate 1.0 to Floodgate 2.0?
-Floodgate 2.0 is not compatible with Floodgate 1.0 and Floodgate 1.0 is not compatible with Floodgate 2.0, which means there may be some manual upgrading required. When Floodgate 2.0 is loaded for the first time (on your server), it will try to convert the Floodgate 1.0 config to a Floodgate 2.0 config and it will generate a new key (the old one can be found under `old-key.pem`). Floodgate 2.0 uses a different algorithm for the key and because of that, you now only have one key (called `key.pem`) instead of two. You will have to copy the new Floodgate key (like you had to do in the initial startup) to all the servers that use Floodgate, including Geyser.<br>
-
-Probably not everyone will understand what has been said, so here is a step-by-step guide:
-1. Replace Geyser with the [latest Geyser version with Floodgate 2.0 support](https://ci.opencollab.dev/job/GeyserMC/job/Geyser/job/floodgate-2.0/) (the latest Geyser master doesn't work) and replace every server that uses Floodgate with the [latest Floodgate 2.0 version](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/dev%252F2.0/).
-2. Restart **one** server that uses Floodgate and let Floodgate update the config and let Floodgate generate a new key (you don't have to do anything for that, except for restarting the server).
-3. Look at the Floodgate configuration of that server and check if `config-version` is present in the Floodgate config. While you are there, please decide if you want to continue using the legacy prefix `*` or use one of the recommended prefixes: `.` (the new default), `+` or `-`. All those new prefixes are easier to use for commands since you don't have to wrap them in quotes. For example `/tp "*Tim203"` becomes `/tp .Tim203`. If `config-version` is not present there, make sure to check if you really installed Floodgate 2.0 and if you did, please contact us on Discord. If `config-version` is present there, copy the files: `config.yml` and `key.pem` to all your servers that use Floodgate. You only have to copy `key.pem` for Geyser (since it would override the Geyser config if you did copy `config.yml`), but make sure that you edit the Geyser config to point to `key.pem` instead of `public-key.pem` (under the name `floodgate-key-file`).
-4. Restart the other servers and check for errors.
-5. Try to join Geyser with one account to check if everything works as expected. If it doesn't, please make sure that you followed every step correctly. If you did everything correctly and it still doesn't work, join our Discord to get support.
-
-Depending on if you want to keep using [Global Linking](#What-is-Global-Linking), which is enabled by default, you should be ready to go.
 
 ## What is the Global Api?
 The Global Api is an API that is available for every server. It currently includes: [Global Linking](#What-is-Global-Linking), [skin uploading](#What-is-skin-uploading), getting a xuid by gamertag, and getting a gamertag by xuid.
