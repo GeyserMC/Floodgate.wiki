@@ -7,7 +7,6 @@ Geyser: https://ci.opencollab.dev/job/GeyserMC/job/Geyser/job/master/
 
 ## Content
 
-- [How do I migrate from Floodgate 1.0 to Floodgate 2.0?](#How-do-I-migrate-from-Floodgate-10-to-Floodgate-20)
 - [What is the Global Api?](#What-is-the-Global-Api)
 - [What is Global Linking?](#What-is-Global-Linking)
 - [What is skin uploading?](#What-is-skin-uploading)
