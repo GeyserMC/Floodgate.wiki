@@ -36,6 +36,7 @@ Skin uploading is also a part of the [Global Api](#What-is-the-Global-Api). It i
 ![Example skin upload](https://cdn.discordapp.com/attachments/613168850925649981/815969801763160104/unknown.png)
 
 
+# This stuff below should probably be moved
 ## Changes to the Floodgate API
 The Floodgate API has also changed. The most important change is that the API methods are no longer static and instead instance-based (you can get the instance using `FloodgateApi#getInstance()`). Most [API methods also have a simple explanation](https://github.com/GeyserMC/Floodgate/tree/dev/2.0/api/src/main/java/org/geysermc/floodgate/api). The [Floodgate Api page](FloodgateApi) will be improved later.
 
