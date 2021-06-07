@@ -27,6 +27,8 @@ Between the Paper builds of 1.15.2-355 and 1.16.5-505, there was a bug where Flo
 
 Ensure that you removed the `usercache.json` file from the server root directory and restart your server.
 
-### Error with Forge/~~Fabric~~
+### Error with Forge or Fabric Bukkit Hybrid
 
-At this time, there is no way to run Floodgate on a Forge ~~or Fabric~~ server - most Bukkit/Forge hybrids do not support the complicated procedures we need to do in order to allow Bedrock players to connect (for the technically minded: these server softwares typically don't support NMS). If you wish to use Floodgate in combination with Forge/~~Fabric~~, we recommend putting these servers behind BungeeCord or Velocity.
+At this time, there is no way to run Floodgate on servers that mix Forge and Bukkit or Fabric and Bukkit - most hybrids do not support the complicated procedures we need to do in order to allow Bedrock players to connect (for the technically minded: these server softwares typically don't support NMS). 
+
+If you wish to use Floodgate in combination with hybrid servers, we recommend putting these servers behind a BungeeCord or Velocity proxy, and running Floodgate on the proxy.
