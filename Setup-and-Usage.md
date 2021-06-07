@@ -50,6 +50,8 @@ Probably not everyone will understand what has been said, so here is a step-by-s
 
 Depending on if you want to keep using [Global Linking](Features.md#What-is-Global-Linking), which is enabled by default, you should be ready to go.
 
+To migrate your Floodgate 1.0 database, follow [these](Setup-and-Usage.md#Local-Linking) steps.
+
 ## Changing/disabling the prefix
 
 ***Please note: we do not recommend removing the prefix unless you are certain that no one will share a username between a Java and Bedrock player.***
