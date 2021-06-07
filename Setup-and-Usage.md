@@ -45,7 +45,7 @@ Probably not everyone will understand what has been said, so here is a step-by-s
 4. Restart the other servers and check for errors.
 5. Try to join Geyser with one account to check if everything works as expected. If it doesn't, please make sure that you followed every step correctly. If you did everything correctly and it still doesn't work, join our Discord to get support.
 
-Depending on if you want to keep using [Global Linking](#What-is-Global-Linking), which is enabled by default, you should be ready to go.
+Depending on if you want to keep using [Global Linking](Features.md#What-is-Global-Linking), which is enabled by default, you should be ready to go.
 
 ## Changing/disabling the prefix
 
