@@ -29,18 +29,24 @@ player-link:
 
 Once you saved the config and restarted your server you should be using Global Linking.
 
+If you don't want to use Global Linking, you can disable `enable-global-linking` in the Floodgate config.
+
 ### Local Linking
-You can also set up local linking on your server, in combination with Global Linking. If you don't want to use Global Linking, you can disable `enable-global-linking` in the Floodgate config. Link entries in your local database will override entries in the Global Linking Server. 
+You can also set up a local linking database on your server. Local linking can work with Global Linking at the same time. Link entries in your local database will override entries in the Global Linking Server.
 
 If using a proxy like BungeeCord or Velocity, only follow these steps on the proxy.
 
-1. Download one of the linking databases [here](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/) or get your linking database from Floodgate 1.0
-2. Copy the linking database *into* the plugin folder of floodgate 2.0
+1. Download one of the linking databases [here](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/) or get your linking database from Floodgate 1.0.
+2. Copy the linking database *into* the plugin folder of floodgate 2.0.
 3. Uncomment and enable `enable-own-linking` in the `player-link` section of Floodgate.
-4. Set `type` in the `player-link` section to your database type (currently either `mysql` or `sqlite`). The type of the old floodgate 1.0 database is `mysql`.
+4. Set `type` in the `player-link` section to your database type (currently either `mysql` or `sqlite`). The type of the old Floodgate 1.0 database is `mysql`.
 5. Restart your server
+6. Use the same commands that Global Linking lists above
 
 ## What is skin uploading?
-Skin uploading is also a part of the [Global Api](#What-is-the-Global-Api). It is responsible for converting Bedrock skins to Java skins and uploading them to make them show up on Java Edition.
+Skins of Bedrock player should be visible to Java players on servers with Floodgate 2.0 installed.  
+If they aren't, it's possible that the skin the player is using isn't supported (Such as Persona Skins with drastically different 3D models), or that the queue for skin uploading has grown too large (Floodgate 2.0 uses [MineSkin](https://mineskin.org/)).
+
+Skin uploading is also a part of the [Global Api](#What-is-the-Global-Api). It is responsible for converting Bedrock skins to Java skins and uploading them to Mojang servers make them show up on Java Edition.
 
 ![Example skin upload](https://cdn.discordapp.com/attachments/613168850925649981/815969801763160104/unknown.png)

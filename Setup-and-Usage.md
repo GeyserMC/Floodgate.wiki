@@ -11,7 +11,8 @@ Geyser: https://ci.opencollab.dev/job/GeyserMC/job/Geyser/job/master/
 ## Setting Up
 *Any reference to Spigot here also refers to any compatible server software such as Paper.*
 
-For multi-server setups: you only are required to install Floodgate on the BungeeCord or Velocity proxy unless you want to use the Floodgate API on the other servers - see below for the installation process.
+For BungeeCord/Velocity setups: you only are required to install Floodgate on the BungeeCord or Velocity proxy unless you want to use the Floodgate API on the backendservers - see [below](installing-floodgate-also-on-spigot-servers-behind-bungeecord-or-velocity) for the installation process.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *Note:* Installing Floodgate on the backend servers will allow Bedrock player skins to display without the Bedrock player having to switch backend servers.
 
 - Download the Floodgate plugin from [here](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/) and add it to your plugins folder on your frontend server.
     - `floodgate-spigot.jar` for Spigot, Paper, etc
@@ -27,7 +28,7 @@ For multi-server setups: you only are required to install Floodgate on the Bunge
 
 This is only needed when you want to use the Floodgate API on your Spigot server(s) behind a proxy.
 
-- Install Floodgate on the proxy and on *all* backend servers as per the [previous insructions](#installing-floodgate-on-frontend-servers-proxies-or-normal-servers)
+- Install Floodgate on the proxy and on *all* backend servers as per the [previous insructions](#setting-up)
 - Enable `ip_forward` in your BungeeCord `config.yml` if using BungeeCord
 - Set `bungeecord` to `true` in your `spigot.yml`
 - Start the proxy server.

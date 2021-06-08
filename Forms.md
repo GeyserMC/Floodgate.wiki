@@ -80,7 +80,7 @@ Limited to CustomForm
 Limited to CustomForm.
 
 ### Label
-???
+Limited to CustomForm.
 
 ### Slider
 Limited to CustomForm.

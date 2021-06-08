@@ -4,7 +4,8 @@
 - [Floodgate 2.0, explained](Floodgate-2.0.md)
 - [Features](Features.md)
   - [GlobalApi](Features.md#what-is-the-global-api)
-  - [Account Linking](Features.md#what-is-global-linking)
+  - [Global Account Linking](Features.md#what-is-global-linking)
+  - [Local Account Linking](Features.md#local-linking)
   - [Skin Uploading](Features.md#what-is-skin-uploading)
 - API information
   - [FloodgateApi](FloodgateApi.md)
