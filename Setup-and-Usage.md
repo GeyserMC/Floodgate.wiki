@@ -1,3 +1,4 @@
+## Downloads:
 
 Floodgate 2.0: https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/  
 Geyser: https://ci.opencollab.dev/job/GeyserMC/job/Geyser/job/master/
@@ -6,12 +7,13 @@ Geyser: https://ci.opencollab.dev/job/GeyserMC/job/Geyser/job/master/
 
 - You must own/manage the server in order to add Floodgate. *If you do not own the server, Floodgate does not allow you to bypass logging into Java servers that require a Mojang Java account*.
 - You must either be running Geyser as a [plugin](https://github.com/GeyserMC/Geyser/wiki/Setup#plugin-setup), or be running [Geyser Standalone](https://github.com/GeyserMC/Geyser/wiki/Setup#Standalone-Setup). Floodgate does not replace Geyser.
+- You should make sure your Geyser is on the latest version (old versions of Geyser that worked with Floodgate 1.0 will not work with Floodgate 2.0)
 - `floodgate-spigot.jar` cannot be installed on CraftBukkit/Bukkit servers.
 
 ## Setting Up
 *Any reference to Spigot here also refers to any compatible server software such as Paper.*
 
-For BungeeCord/Velocity setups: you only are required to install Floodgate on the BungeeCord or Velocity proxy unless you want to use the Floodgate API on the backendservers - see [below](installing-floodgate-also-on-spigot-servers-behind-bungeecord-or-velocity) for the installation process.  
+For BungeeCord/Velocity setups: you only are required to install Floodgate on the BungeeCord or Velocity proxy unless you want to use the Floodgate API on the backend servers - see [below](installing-floodgate-also-on-spigot-servers-behind-bungeecord-or-velocity) for the installation process.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; *Note:* Installing Floodgate on the backend servers will allow Bedrock player skins to display without the Bedrock player having to switch backend servers.
 
 - Download the Floodgate plugin from [here](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/) and add it to your plugins folder on your frontend server.
