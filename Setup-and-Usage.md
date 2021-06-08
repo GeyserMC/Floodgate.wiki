@@ -51,9 +51,9 @@ Probably not everyone will understand what has been said, so here is a step-by-s
 7. Restart the other servers and check for errors.
 8. Try to join Geyser with one account to check if everything works as expected. If it doesn't, please make sure that you followed every step correctly. If you did everything correctly and it still doesn't work, join our Discord to get support.
 
-Depending on if you want to keep using [Global Linking](Features.md#What-is-Global-Linking), which is enabled by default, you should be ready to go.
+Depending on if you want to keep using [Global Linking](Features#What-is-Global-Linking), which is enabled by default, you should be ready to go.
 
-To migrate your Floodgate 1.0 local account linking database, follow [these](Features.md#Local-Linking) steps.
+To migrate your Floodgate 1.0 local account linking database, follow [these](Features#Local-Linking) steps.
 
 ## Changing/disabling the prefix
 
@@ -61,7 +61,7 @@ To migrate your Floodgate 1.0 local account linking database, follow [these](Fea
 
 In your Floodgate config, change `username-prefix` to whichever prefix you desire - you can set it to `""` and there will be no prefix.
 
-On some older Paper servers (or any forks that use them), you may need to also shut down your server and delete your `usercache.json` file located in the same folder as your server jar to prevent users who already joined from having the old prefix. See [this issue](Issues.md#Prefix-is not-changing-on-the-server-after-changing-it in-the-config.) for more information.
+On some older Paper servers (or any forks that use them), you may need to also shut down your server and delete your `usercache.json` file located in the same folder as your server jar to prevent users who already joined from having the old prefix. See [this issue](Issues#Prefix-is not-changing-on-the-server-after-changing-it in-the-config.) for more information.
 
 ## Obtaining UUIDs for Floodgate players
 Check your server logs, or use [this](https://floodgate-uuid.heathmitchell1.repl.co/) page. If this doesn't work, then try this method:
