@@ -33,7 +33,7 @@ player-link:
   # accounts, allowing people to link once, join everywhere (on servers with global linking).
   use-global-linking: true
 ```
-([see the default config](https://github.com/GeyserMC/Floodgate/blob/dev/master/common/src/main/resources/config.yml))
+([see the default config](https://github.com/GeyserMC/Floodgate/blob/master/common/src/main/resources/config.yml))
 
 Once you saved the config and restarted your server you should be using Global Linking.
 
@@ -53,7 +53,7 @@ If using a proxy like BungeeCord or Velocity, only follow these steps on the pro
 
 ## What is skin uploading?
 Skins of Bedrock player should be visible to Java players on servers with Floodgate 2.0 installed.  
-If they aren't, it's possible that the skin the player is using isn't supported (Such as Persona Skins with drastically different 3D models), or that the queue for skin uploading has grown too large (Floodgate 2.0 uses [MineSkin](https://mineskin.org/)).
+If they aren't, it's most likely that the skin uploading queue has grown too large and can take a while to upload your skin.
 
 Skin uploading is also a part of the [Global Api](#What-is-the-Global-Api). It is responsible for converting Bedrock skins to Java skins and uploading them to Mojang servers make them show up on Java Edition.
 
