@@ -1,4 +1,4 @@
-### Floodgate has an API to extend what is possible and allow servers to get information about the Bedrock client. It also allows other plugins access to [Cumulus](Forms.md)
+### Floodgate has an API to extend what is possible and allow servers to get information about the Bedrock client. It also allows other plugins access to [Cumulus](Forms)
 
 This page will contain information about class FloodgateApi.<br>
 See the sidebar for more information about other parts of the API.
@@ -17,7 +17,7 @@ FloodgateApi.getInstance();
 
 After you got the instance, you have access to all the methods.<br>
 Use the documentation in the API module to see (and get info about) every single method available.  
-Most [API methods have a simple explanation](https://github.com/GeyserMC/Floodgate/tree/dev/master/api/src/main/java/org/geysermc/floodgate/api).
+Most [API methods have a simple explanation](https://github.com/GeyserMC/Floodgate/tree/master/api/src/main/java/org/geysermc/floodgate/api).
 
 #### We'll highlight a few to get you started quickly:<br>
 
