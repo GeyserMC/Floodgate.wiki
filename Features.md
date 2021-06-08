@@ -47,7 +47,7 @@ If using a proxy like BungeeCord or Velocity, only follow these steps on the pro
 1. Download one of the linking databases [here](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/) or get your linking database from Floodgate 1.0.
 2. Copy the linking database *into* the plugin folder of floodgate 2.0.
 3. Uncomment and enable `enable-own-linking` in the `player-link` section of Floodgate.
-4. Set `type` in the `player-link` section to your database type (currently either `mysql` or `sqlite`). The type of the old Floodgate 1.0 database is `mysql`.
+4. Set `type` in the `player-link` section to your database type (currently either `mysql` or `sqlite`). The type of the old Floodgate 1.0 database is `sqlite`.
 5. Restart your server
 6. Use the same commands that Global Linking lists above
 
