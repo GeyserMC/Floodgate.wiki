@@ -3,6 +3,7 @@
   - [Flodgate 1.0 migration](Setup-and-Usage.md#How-do-I-migrate-from-Floodgate-1.0-to-Floodgate-2.0)
 - [Floodgate 2.0, explained](Floodgate-2.0.md)
 - [Features](Features.md)
+  - [Whitelist Command](Features.md#whitelist-command)
   - [GlobalApi](Features.md#what-is-the-global-api)
   - [Global Account Linking](Features.md#what-is-global-linking)
   - [Local Account Linking](Features.md#local-linking)
