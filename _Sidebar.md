@@ -1,6 +1,6 @@
 - [Home](Home)
 - [Setup and Usage](Setup-and-Usage)
-  - [Flodgate 1.0 migration](Setup-and-Usage#How-do-I-migrate-from-Floodgate-1.0-to-Floodgate-2.0)
+  - [Floodgate 1.0 migration](Setup-and-Usage#How-do-I-migrate-from-Floodgate-1.0-to-Floodgate-2.0)
 - [Issues](Issues)
 - [Features](Features)
   - [Whitelist Command](Features#whitelist-command)
