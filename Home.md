@@ -7,4 +7,6 @@ Floodgate 2.0 is a rewrite of Floodgate 1.0, with various bugfixes and improveme
 being able to [use Bedrock forms](Forms), link your account once and login on every server that has [Global Linking](Features#What-is-Global-Linking) enabled,
 and the [Global Api](Features#What-is-the-Global-Api).<br>
 
-### See the sidebar to the right for setup instructions, features, the Floodgate Api, and more. Downloads are available [here](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/).
+### See the sidebar to the right for setup instructions, features, the Floodgate Api, and more.
+
+ Downloads are available [here](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/).
