@@ -8,7 +8,7 @@ In some instances, like if you have the `username-prefix` set to `*`, you may ne
 It is likely you have enabled `send-floodgate-data` in your Floodgate config but either Floodgate isn't installed on the target server, or you floodgate key isn't the same between the installs of the plugin (please copy them so they all use the same key).
 
 ## Access token can not be null or empty
-This may be because you forgot to set the auth-type in the config to `floodgate`. ~~If that isn't it, check to make sure your config contains the line `floodgate-key-file: public-key.pem`. If not, just copy that in directly.~~
+This may be because you forgot to set the auth-type in the config to `floodgate`.
 
 ## Invalid packet id: ##
 This usually means one of two things:
