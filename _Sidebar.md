@@ -12,3 +12,4 @@
   - [FloodgateApi](FloodgateApi)
   - [FloodgatePlayer](FloodgatePlayer)
   - [Forms and Cumulus](Forms)
+- [Commands](Commands)
