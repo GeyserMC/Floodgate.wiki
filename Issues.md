@@ -30,6 +30,10 @@ Between the Paper builds of 1.15.2-355 and 1.16.5-505, there was a bug where Flo
 
 Ensure that you removed the `usercache.json` file from the server root directory and restart your server.
 
+## Issues with LuckPerms and prefixes
+
+Set `allow-invalid-usernames` to `true` in LuckPerms' config.
+
 ## Error with Forge or Fabric Bukkit Hybrid
 
 At this time, there is no way to run Floodgate on servers that mix Forge and Bukkit or Fabric and Bukkit (For example: Magma, Mohist, and Cardboard/Bukkit4Fabric) - most hybrids do not support the complicated procedures we need to do in order to allow Bedrock players to connect (for the technically minded: these server softwares typically don't support NMS). 
