@@ -5,8 +5,7 @@ See the sidebar for more information about other parts of the API.
 
 ### Accessing the Floodgate API
 
-Floodgate uses the open collaboration repo.
-The following example is for Maven, the same concept applies for Gradle etc.
+Floodgate uses the open collaboration repo. The following example is for Maven, but the same concept applies for Gradle etc.
 ```xml
 <repository>
   <id>opencollab-snapshot</id>
