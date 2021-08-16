@@ -45,12 +45,15 @@ You can also set up a local linking database on your server. Local linking can w
 Note that you only have to follow these steps on your proxy (BungeeCord or Velocity), if you have one.
 
 1. Download one of the linking databases extensions [here](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/).
-  If you need help picking the right one: choose `mysql` if you already have a database or want to have a multi-proxy setup. For anything else choose `sqlite`)
-2. Copy the linking database extension jar file you just downloaded *into* the floodgate 2.0 plugin folder (e.g. `/plugins/floodgate/`).
+  If you need help picking the right one: choose `mysql` if you already have a database or want to have a multi-proxy setup. For anything else choose `sqlite`.
+2. Copy the database extension jar you just downloaded *into* the floodgate 2.0 plugin folder (e.g. `/plugins/floodgate/`).
 3. Uncomment and enable `enable-own-linking` in the `player-link` section of Floodgate.
 4. Set `type` in the `player-link` section to your database type (currently either `mysql` or `sqlite`). (If you used Floodgate 1.0 and had linking enabled back then; the database type was `sqlite`).
 5. Restart your server
-6. Use the same commands that Global Linking lists above
+
+If you have selected `mysql` a new data folder for the database should be generated inside the Floodgate data folder. You can enter your database credentials in there. After you did that restart your server once more.
+
+That should be it. You can then link your accounts by following the instructions you get when typing `/linkaccount`.
 
 ## What is skin uploading?
 Skins of Bedrock player should be visible to Java players on servers with Floodgate 2.0 installed.  
