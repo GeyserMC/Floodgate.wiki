@@ -42,7 +42,7 @@ If you don't want to use Global Linking, you can disable `enable-global-linking`
 ### Local Linking
 You can also set up a local linking database on your server. Local linking can work with Global Linking at the same time. Link entries in your local database will override entries in the Global Linking Server.
 
-If using a proxy like BungeeCord or Velocity, only follow these steps on the proxy.
+Note that you only have to follow these steps on your proxy (BungeeCord or Velocity), if you have one.
 
 1. Download one of the linking databases [here](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/).
 2. Copy the linking database *into* the floodgate 2.0 plugin folder (e.g. `/plugins/floodgate/`).
