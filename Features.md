@@ -45,7 +45,7 @@ You can also set up a local linking database on your server. Local linking can w
 Note that you only have to follow these steps on your proxy (BungeeCord or Velocity), if you have one.
 
 1. Download one of the linking databases extensions [here](https://ci.opencollab.dev/job/GeyserMC/job/Floodgate/job/master/).
-  (If you need help picking one of them: if you already have a database or want to have a multi-proxy setup: choose `mysql`, otherwise choose `sqlite`)
+  If you need help picking the right one: choose `mysql` if you already have a database or want to have a multi-proxy setup. For anything else choose `sqlite`)
 2. Copy the linking database extension jar file you just downloaded *into* the floodgate 2.0 plugin folder (e.g. `/plugins/floodgate/`).
 3. Uncomment and enable `enable-own-linking` in the `player-link` section of Floodgate.
 4. Set `type` in the `player-link` section to your database type (currently either `mysql` or `sqlite`). (If you used Floodgate 1.0 and had linking enabled back then; the database type was `sqlite`).
