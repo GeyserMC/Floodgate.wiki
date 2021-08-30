@@ -7,14 +7,14 @@ In some instances, like if you have the `username-prefix` set to `*`, you may ne
 ## If you wish to use IP forwarding, please enable it in your BungeeCord config as well!
 It is likely you have enabled `send-floodgate-data` in your Floodgate config but either Floodgate isn't installed on the target server, or you floodgate key isn't the same between the installs of the plugin (please copy them so they all use the same key).
 
-## Access token can not be null or empty
-This may be because you forgot to set the auth-type in the config to `floodgate`.
+## `java.lang.IllegalStateException: Cannot reply to EncryptionRequestPacket without profile and access token.`
 
-## Invalid packet id: ##
-This usually means one of two things:
+Make sure the server has Floodgate installed and started up correctly. Otherwise, see if the next line fixes your error.
 
-* You did not follow the Floodgate instructions properly. However, in an unlikely scenario, this could also be an error related to uploading through FTP. Using ASCII will not work here, and you need to make sure you're on binary when uploading. We recommend using [WinSCP](https://winscp.net/eng/index.php) if you need to use FTP.
-* You're trying to log in without an Xbox account. Floodgate requires an Xbox account to authenticate the Bedrock player.
+## `javax.crypto.AEADBadTagException: Tag mismatch!`
+
+If Geyser and Floodgate are on the same server, shut down your server, delete the `floodgate` plugin folder, delete any key file in the Geyser folder, and restart your server.
+If Geyser and Floodgate are not on the same server and you had to copy the key file, this could also be an error related to uploading through FTP. Using ASCII will not work here, and you need to make sure you're on binary when uploading. We recommend using [WinSCP](https://winscp.net/eng/index.php) if you need to use FTP.
 
 ## java.lang.NumberFormatException: For input string: ""
 
