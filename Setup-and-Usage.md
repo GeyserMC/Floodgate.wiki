@@ -57,7 +57,7 @@ To migrate your Floodgate 1.0 local account linking database, follow [these](Fea
 
 ## Changing/disabling the prefix
 
-***Please note: we do not recommend removing the prefix unless you are certain that no one will share a username between a Java and Bedrock player.***
+***Please note: we do not recommend removing the prefix unless you are certain that no one will share a username between a Java and Bedrock player. Duplicated usernames will cause weird situations, like being unable to teleport to one of the players.***
 
 In your Floodgate config, change `username-prefix` to whichever prefix you desire - you can set it to `""` and there will be no prefix.
 
