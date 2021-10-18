@@ -4,6 +4,8 @@ Floodgate 2.0 has a whitelist command, `fwhitelist`, that should be used for add
 `fwhitelist add Tim203`
 `fwhitelist remove Tim203`
 
+You can also specify a UUID: `fwhitelist add 00000000-0000-0000-0009-01f64f65c7c3`
+
 The permission node is `floodgate.command.whitelist`.
 
 ## What is the Global Api?
