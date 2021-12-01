@@ -24,6 +24,10 @@ You're trying to log in without an Xbox account. Floodgate requires an Xbox acco
 
 Set `ip-forwarding` in your BungeeCord to `true`.
 
+## "Please connect through the official Geyser" disconnect message
+
+Ensure that Floodgate and Geyser are both up-to-date.
+
 ## Prefix is not changing on the server after changing it in the config.
 
 Between the Paper builds of 1.15.2-355 and 1.16.5-505, there was a bug where Floodgate players who had already connected to the server would not have their prefixed changed. Paper builds 1.16.5-506 and later fix this issue.
